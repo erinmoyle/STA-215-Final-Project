@@ -1,0 +1,5 @@
+library(readr)
+data <- read_delim("data.csv")
+dim(data)
+names(data)
+summary(data)
